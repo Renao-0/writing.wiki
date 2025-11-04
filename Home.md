@@ -15,7 +15,7 @@
 
 <div align="left">
       <a href="https://youtu.be/DK7CVqbtW0A">
-         <img src="https://img.youtube.com/vi/Z-vZuBX0Cmk/0.jpg" style="width:100%;">
+         <img src="https://github.com/Renao-0/writing/blob/main/Z91cVpCM_400x400.jpg" style="width:100%;">
       </a>
 </div>
 ### Heading 3
