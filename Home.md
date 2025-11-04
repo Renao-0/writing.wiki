@@ -1,3 +1,7 @@
+# Table of Contents
+1. [Topico 1](#Heading-1)
+2. [Topico 2](#Heading-2)
+
 # Heading 1
 
 | Information type | Description |
